@@ -1,0 +1,17 @@
+{
+  "name": "akramooo/php_final",
+  "authors": [
+    {
+      "name": "Akramoooo",
+      "email": "dolakovakram1406@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "App\\": "Src/"
+    }
+  },
+  "require": {
+    "phpmailer/phpmailer": "^7.1"
+  }
+}
